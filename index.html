@@ -3,38 +3,44 @@
 <head>
   <meta charset="UTF-8">
   <title>Beranda - HIMA UNAI</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
   <header>
     <div class="logo-kiri">
-    <img src="Logo-Unai.png" alt="Logo UNAI">
-    <img src="LogoHimaFTI.jpg" alt="Logo FTI">
-  </div>
-    <h1>Selamat Datang di Sistem Informasi HIMA FTI UNAI</h1>
+      <img src="assets/Logo-Unai.png" alt="Logo UNAI">
+    </div>
+    <h1>Selamat Datang di Sistem Informasi HIMA UNAI</h1>
     <nav>
-      <a href="index.html">Beranda</a>
-      <a href="anggota.html">Anggota</a>
-      <a href="kegiatan.html">Kegiatan</a>
-      <a href="keuangan.html">Keuangan</a>
-      <a href="dokumentasi.html">Dokumentasi</a>
-      <a href="pengumuman.html">Pengumuman</a>
-      <a href="login.html">Login</a>
+      <!-- Tidak perlu link ke halaman khusus karena ini landing -->
+      <a href="index.html">🏠</a>
     </nav>
   </header>
-<main>
-  <h2>Informasi Terbaru</h2>
-  <ul>
-    <li><strong>04 Agustus 2025:</strong> Rapat rutin HIMA akan dilaksanakan pukul 16.00 di ruang 203 FTI.</li>
-    <li><strong>01 Agustus 2025:</strong> Pengumpulan laporan keuangan HIMA semester genap telah dibuka hingga 10 Agustus.</li>
-    <li><strong>30 Juli 2025:</strong> Dokumentasi kegiatan bakti sosial telah diunggah di halaman Dokumentasi.</li>
-    <li><strong>28 Juli 2025:</strong> Telah dibuka pendaftaran anggota baru untuk divisi Media dan Humas.</li>
-  </ul>
-  <p>Selamat datang di sistem informasi HIMA. Silakan pilih menu di atas.</p>
-  <div class="foto-container">
-    <!-- Bisa tambahkan gambar dokumentasi di sini nanti -->
+
+  <div class="container">
+    <!-- Sidebar kiri -->
+    <aside class="sidebar">
+      <h3>HIMA Fakultas</h3>
+      <ul>
+        <li><a href="HimaFFIL/index.html">HIMA FFIL</a></li>
+        <li><a href="HimaFIK/index.html">HIMA FIK</a></li>
+        <li><a href="HimaFE/index.html">HIMA FE</a></li>
+        <li><a href="HimaFKIP/index.html">HIMA FKIP</a></li>
+        <li><a href="HimaFMIPA/index.html">HIMA FMIPA</a></li>
+        <li><a href="HimaFTI/index.html">HIMA FTI</a></li>
+      </ul>
+    </aside>
+
+    <main class="konten">
+      <h2>Informasi Umum</h2>
+      <p>Selamat datang di sistem informasi HIMA UNAI. Pilih salah satu HIMA fakultas di sidebar kiri untuk mengakses informasi masing-masing.</p>
+
+      <div class="foto-container">
+        <!-- Bisa tambahkan foto kampus atau logo hima -->
+        <img src="assets/unai-campus.jpg" alt="UNAI Campus" style="max-width:100%; border-radius:8px;">
+      </div>
+    </main>
   </div>
-</main>
 
   <footer>
     <p>&copy; 2025 HIMA UNAI</p>

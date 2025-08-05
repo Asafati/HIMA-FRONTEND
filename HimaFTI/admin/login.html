@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Admin HIMA FTI - UNAI</title>
+  <link rel="stylesheet" href=".../assets/style.css">
+  <style>
+    .error {
+      color: red;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-kiri">
+      <img src=".../assets/Logo-Unai.png" alt="Logo UNAI">
+      <img src=".../assets/LogoHimaFTI.jpg" alt="Logo FTI">
+    </div>
+    <h1>Login Admin HIMA FTI UNAI</h1>
+    <nav>
+      <a href="../index.html">🏫 FICT</a>
+      <a href="login.html">🔐 Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Login Admin</h2>
+    <p>Silakan login untuk mengakses dashboard admin HIMA FTI.</p>
+
+    <form class="form-login" id="loginForm">
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username" required>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required>
+
+      <button type="submit">Login</button>
+      <p class="error" id="errorMsg"></p>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 HIMA FTI UNAI</p>
+  </footer>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+      const errorMsg = document.getElementById("errorMsg");
+
+      if (username === "himafti@2025" && password === "123456789") {
+        // Simulasi redirect ke dashboard
+        alert("Login berhasil!");
+        window.location.href = "dashboard.html"; // buat file ini nanti
+      } else {
+        errorMsg.textContent = "Username atau password salah.";
+      }
+    });
+  </script>
+</body>
+</html>
